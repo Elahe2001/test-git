@@ -10,5 +10,4 @@ def main():
     print("Elahe Heydari")
 
 
-if __name__ == ' __main__':
-    main()
+
