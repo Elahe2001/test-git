@@ -11,3 +11,11 @@ def x(a, b):
     return a + b
 
 
+def power(a, b):
+    """
+
+    Args:
+        a (_type_): _description_
+        b (_type_): _description_
+    """
+    return a ** b
