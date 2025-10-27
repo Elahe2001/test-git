@@ -10,3 +10,7 @@ def main():
     c = 3
     d = add(a, b, c)
     print(d)
+
+
+if __name__ == ' __main__':
+    main()
